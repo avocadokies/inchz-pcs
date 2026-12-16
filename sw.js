@@ -1,5 +1,5 @@
 // INCHZ PCS launcher - caches the launcher screen so the icon opens instantly.
-var CACHE = 'inchz-pcs-v1';
+var CACHE = 'inchz-pcs-v2';
 var FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon.png'];
 
 self.addEventListener('install', function (e) {
